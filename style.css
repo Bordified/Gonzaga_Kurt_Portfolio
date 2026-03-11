@@ -1,0 +1,151 @@
+/* =========================
+   General Body
+========================= */
+body {
+    background: linear-gradient(135deg, rgba(10, 10, 30, 0.6), rgba(25, 25, 60, 0.6)),
+                url("image/123.jpg") no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #000; /* <-- change text to black */
+}
+
+/* =========================
+   Main Container
+========================= */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(0,0,0,0.2);
+    padding: 40px;
+    width: 80%;
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    color: #000; /* <-- text inside container black */
+}
+
+/* =========================
+   Title
+========================= */
+#title {
+    color: #000; /* title black */
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: none; /* remove neon glow for black */
+}
+
+/* =========================
+   Introduction
+========================= */
+.intro {
+    font-size: 1.2rem;
+    color: #000; /* intro text black */
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* =========================
+   Profile Image
+========================= */
+.profile {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 25px 0;
+    border: 5px solid #3498db;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   Table Styles
+========================= */
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 75%;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    color: #000; /* table text black */
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #ddd;
+    color: #000; /* ensure table text black */
+}
+
+th {
+    background: #3498db;
+    color: #fff; /* header stays white for contrast */
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tr:hover {
+    background: #e1f0ff;
+}
+
+/* =========================
+   Goal Section
+========================= */
+#goal {
+    background: #f9f9f9;
+    padding: 25px;
+    margin-top: 30px;
+    border-left: 6px solid #3498db;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    color: #000; /* goal text black */
+}
+
+/* =========================
+   Lists
+========================= */
+ul {
+    list-style-position: inside;
+    margin: 10px 0;
+    color: #000; /* list text black */
+}
+
+/* =========================
+   Links / Buttons
+========================= */
+a {
+    display: inline-block;
+    margin: 12px;
+    color: #3498db; /* keep buttons blue */
+    font-weight: 600;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(52, 152, 219, 0.2);
+}
+
+a:hover {
+    color: #fff;
+    background: #3498db;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(52, 152, 219, 0.4);
+    transform: translateY(-2px);
+}
